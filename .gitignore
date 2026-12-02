@@ -1,0 +1,34 @@
+# Compiled binaries
+daytime_server
+daytime_client
+echo_server
+echo_client
+web_server
+frame_server
+frame_client
+thread_server
+select_server
+chat_server
+chat_client
+*.exe
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+.vs/
+*.sln
+*.vcxproj*
+*.user
+
+# macOS
+.DS_Store
+
+# Report build artifacts
+report/node_modules/
+report/page-*.jpg
+report/build_report.js
+report/package.json
+report/package-lock.json
+report/ist_logo.png
